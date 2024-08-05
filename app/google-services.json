@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "594336625662",
+    "project_id": "my-agenda-firebase",
+    "storage_bucket": "my-agenda-firebase.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594336625662:android:6c449743bab0fbb0de86af",
+        "android_client_info": {
+          "package_name": "com.example.agendafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsz_R5j-q9oWOvuW8rFjAkisZe71Ie6A8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
