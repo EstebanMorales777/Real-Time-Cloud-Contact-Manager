@@ -13,11 +13,14 @@
         android:layout_height="match_parent"
         android:stretchColumns="*"
         tools:context="${relativePackage}.${activityClass}" >
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_span="2"
-            android:text="@string/nombre" />
+            android:text="@string/nombre"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <EditText
             android:id="@+id/txtNombre"
@@ -28,14 +31,20 @@
             <requestFocus />
         </EditText>
         <TableRow>
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/tel1" />
+                android:text="@string/tel1"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/tel2" />
+                android:text="@string/tel2"
+                android:textSize="16sp"
+                android:textStyle="bold" />
         </TableRow>
         <TableRow>
             <EditText
@@ -52,50 +61,65 @@
                 android:ems="10"
                 android:inputType="phone" />
         </TableRow>
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_span="2"
-            android:text="@string/direccion" />
+            android:text="@string/direccion"
+            android:textSize="16sp"
+            android:textStyle="bold" />
         <EditText
             android:id="@+id/txtDireccion"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:ems="10"
             android:inputType="textPostalAddress" />
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_span="2"
-            android:text="@string/notas" />
+            android:text="@string/notas"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
         <EditText
             android:id="@+id/txtNotas"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="150dp"
             android:layout_weight="0.97"
             android:ems="10"
             android:inputType="textMultiLine" />
+
         <CheckBox
             android:id="@+id/cbxFavorito"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/favorito" />
+            android:text="@string/favorito"
+            android:textStyle="bold" />
         <TableRow >
+
             <Button
                 android:id="@+id/btnLimpiar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:backgroundTint="#D14545"
                 android:text="@string/btn_limpiar" />
+
             <Button
                 android:id="@+id/btnGuardar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:backgroundTint="#44CA2C"
                 android:text="@string/btn_guardar" />
         </TableRow>
+
         <Button
             android:id="@+id/btnListar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:backgroundTint="#05B58B"
             android:text="@string/btn_listar" />
     </TableLayout>
 
